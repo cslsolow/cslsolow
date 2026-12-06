@@ -17,7 +17,7 @@
 
 ---
 
-### 雪之下研究室
+### 雪之下·雪乃研究室
 
 I work on **AI for Software Engineering**, especially LLM-based coding agents,
 repository-level code understanding, automated debugging, and evaluation for
